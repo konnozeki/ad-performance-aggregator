@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+ad_data.csv
+ad_data.csv.zip
+synthetic.csv
+synthetic-results/

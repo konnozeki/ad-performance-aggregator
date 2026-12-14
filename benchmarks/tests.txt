@@ -1,0 +1,14 @@
+test_cli_csv_values (test_aggregator.AggregatorTest.test_cli_csv_values) ... ok
+test_header_only (test_aggregator.AggregatorTest.test_header_only) ... ok
+test_invalid_strict_and_skip (test_aggregator.AggregatorTest.test_invalid_strict_and_skip) ... ok
+test_missing_and_bad_header_cli (test_aggregator.AggregatorTest.test_missing_and_bad_header_cli) ... ok
+test_permutation_and_partition_invariance (test_aggregator.AggregatorTest.test_permutation_and_partition_invariance) ... ok
+test_reordered_header_and_quoted_id (test_aggregator.AggregatorTest.test_reordered_header_and_quoted_id) ... ok
+test_rounding (test_aggregator.AggregatorTest.test_rounding) ... ok
+test_top10_and_exact_ties (test_aggregator.AggregatorTest.test_top10_and_exact_ties) ... ok
+test_weighted_ratios_and_zero_denominators (test_aggregator.AggregatorTest.test_weighted_ratios_and_zero_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.031s
+
+OK

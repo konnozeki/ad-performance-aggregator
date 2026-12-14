@@ -1,0 +1,6 @@
+bytes=66989814 rows=1860000 campaigns=10000
+Python 3.13.5
+Linux x86_64
+Model name:                              Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+rows=1,860,000 rejected=0 campaigns=10,000 elapsed_seconds=5.657
+peak_rss_mib=97.39
